@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <Description>Executable platform-neutral self-tests for Playroma Sound authoring projects and documents.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Playroma.Sound.Authoring\Playroma.Sound.Authoring.csproj" />
+  </ItemGroup>
+</Project>

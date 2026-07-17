@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Playroma Sound in research or a published tool, please cite this software."
+title: "Playroma Sound"
+type: software
+authors:
+  - family-names: "Robinson"
+    given-names: "Michael"
+version: 0.8.0
+date-released: 2026-07-17
+license: MIT
+abstract: "A procedural audio engine, semantic sound-generation library, streaming-scene runtime, and Windows authoring application for C# and .NET."
+keywords:
+  - procedural audio
+  - sound synthesis
+  - game audio
+  - C sharp
+  - dotnet

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <Description>Console demonstration of the platform-neutral Playroma Sound authoring workspace.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Playroma.Sound.Authoring\Playroma.Sound.Authoring.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,40 @@
+name: Feature request
+description: Propose a focused improvement
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or workflow
+      description: Describe the sound-design or integration problem rather than only the proposed control.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: compatibility
+    attributes:
+      label: Could this affect public APIs or file formats?
+      options:
+        - No
+        - Possibly
+        - Yes
+        - Unsure
+    validations:
+      required: true
+  - type: checkboxes
+    id: originality
+    attributes:
+      label: Asset and originality check
+      options:
+        - label: The proposal does not require ripped audio, ROM data, or unlicensed sample content.
+          required: true

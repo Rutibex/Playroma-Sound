@@ -1,0 +1,75 @@
+name: Bug report
+description: Report a reproducible defect in Playroma Sound
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report a problem. Do not use this form for security vulnerabilities.
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: 0.8.0 or commit hash
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Windows version, .NET SDK version, and Visual Studio version if applicable
+      placeholder: Windows version, .NET SDK 10.0.x, compatible Visual Studio release
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Editor / Sound Lab
+        - Core rendering
+        - DSP
+        - Graph compiler or editor
+        - Generators or presets
+        - Streaming scenes
+        - Analysis or profiler
+        - NAudio / WASAPI playback
+        - Authoring / project files
+        - Build or documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Include the full error text and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Click ...
+        4. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: assets
+    attributes:
+      label: Minimal project or asset
+      description: Attach a minimal non-sensitive .playproject, .playgen, .playsound, or .playstream file when useful.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues.
+          required: true
+        - label: I reproduced this on the latest available code.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true

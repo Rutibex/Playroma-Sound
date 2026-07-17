@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <Description>Executable self-tests for Playroma Sound semantic generators, profiles, variation sets, presets, budgets, mutation, and rendering.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Playroma.Sound.Core\Playroma.Sound.Core.csproj" />
+    <ProjectReference Include="..\..\src\Playroma.Sound.Dsp\Playroma.Sound.Dsp.csproj" />
+    <ProjectReference Include="..\..\src\Playroma.Sound.Graph\Playroma.Sound.Graph.csproj" />
+    <ProjectReference Include="..\..\src\Playroma.Sound.Generators\Playroma.Sound.Generators.csproj" />
+  </ItemGroup>
+</Project>

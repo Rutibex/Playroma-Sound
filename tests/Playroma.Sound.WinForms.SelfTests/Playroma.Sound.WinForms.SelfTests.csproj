@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Playroma.Sound.WinForms\Playroma.Sound.WinForms.csproj" />
+    <ProjectReference Include="..\..\src\Playroma.Sound.Authoring\Playroma.Sound.Authoring.csproj" />
+    <ProjectReference Include="..\..\src\Playroma.Sound.Core\Playroma.Sound.Core.csproj" />
+    <ProjectReference Include="..\..\src\Playroma.Sound.Graph\Playroma.Sound.Graph.csproj" />
+  </ItemGroup>
+</Project>

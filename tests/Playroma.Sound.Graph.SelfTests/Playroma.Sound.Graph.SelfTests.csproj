@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <Description>Executable self-tests for Playroma Sound graph serialization, validation, compilation, runtime, events, and determinism.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Playroma.Sound.Core\Playroma.Sound.Core.csproj" />
+    <ProjectReference Include="..\..\src\Playroma.Sound.Graph\Playroma.Sound.Graph.csproj" />
+  </ItemGroup>
+</Project>
